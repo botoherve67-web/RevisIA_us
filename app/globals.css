@@ -181,3 +181,35 @@ html[data-compact="true"] .panel,html[data-compact="true"] .profile-content{padd
 html[data-theme="light"]{--bg:#f5f7fb;--surface:#fff;--surface-soft:#f8faff;--text:#17233d;--muted:#6c7890;--line:#e5eaf2;--primary:#3157d5;--primary-dark:#2446bb;--primary-soft:#edf1ff;--accent:#e7efff;--success:#13845b;--danger:#c83d4d;--shadow:0 16px 44px rgba(24,42,82,.07)}
 .feature-shop{margin-top:28px;padding:24px}.feature-filters{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin:18px 0}.feature-shop-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.feature-shop-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:12px}.feature-shop-row>div{min-width:0;display:grid;gap:4px}.feature-shop-row strong{font-size:.9rem}.feature-shop-row small{color:var(--muted);font-size:.76rem}.small-note{font-size:.8rem;margin:18px 0}@media(max-width:700px){.feature-filters,.feature-shop-list{grid-template-columns:1fr}.feature-shop-row{align-items:flex-start}.pricing-grid{grid-template-columns:1fr}}
 .course-export-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}.course-export-row .muted{font-size:.82rem}
+
+/* ===== 2.0.4 : administration + expérience mobile type application ===== */
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-tap-highlight-color: transparent; }
+button, a { touch-action: manipulation; }
+.admin-search { display: flex; gap: 8px; margin-bottom: 8px; }
+.admin-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.admin-row:last-child { border-bottom: 0; }
+.admin-row > div { min-width: 0; }
+.admin-row strong, .admin-row small { display: block; overflow: hidden; text-overflow: ellipsis; }
+.admin-row select { width: auto; min-width: 150px; }
+.app-nav { display: none; }
+.install-bar { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; align-items: center; gap: 10px; max-width: 380px; padding: 12px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.install-bar span { flex: 1; font-size: .88rem; line-height: 1.4; }
+@media (max-width: 850px) {
+  html { scroll-padding-bottom: 90px; }
+  body { min-height: 100dvh; padding-bottom: calc(74px + env(safe-area-inset-bottom)); overscroll-behavior-y: none; }
+  .shell { padding-top: calc(16px + env(safe-area-inset-top)); }
+  .app-nav { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; justify-content: space-around; gap: 2px; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -8px 28px rgba(24, 42, 82, .08); }
+  .app-nav a { flex: 1; display: grid; justify-items: center; align-content: center; gap: 1px; min-height: 50px; padding: 5px 2px; border-radius: 12px; color: var(--muted); font-size: .7rem; font-weight: 700; }
+  .app-nav a span { font-size: 1.25rem; line-height: 1; }
+  .app-nav a.active { color: var(--primary); background: var(--primary-soft); }
+  .install-bar { left: 12px; right: 12px; max-width: none; bottom: calc(82px + env(safe-area-inset-bottom)); }
+  input, textarea, select, .input { font-size: 16px; } /* évite le zoom automatique sur iPhone */
+  .btn, .nav-item, .profile-nav-item { min-height: 46px; }
+  .btn.small { min-height: 40px; }
+  .task-row input { width: 22px; height: 22px; }
+}
+@media (max-width: 560px) {
+  .admin-row { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .admin-row select { width: 100%; }
+}

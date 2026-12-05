@@ -66,3 +66,10 @@ Certaines préférences sont enregistrées mais ne pilotent pas encore un servic
 ## Tarification et paiements AlphaPay
 
 La politique commerciale est décrite dans `docs/ALPHAPAY-INTEGRATION.md` : Gratuit (2 imports/mois, pas de QCM, export à 200 FCFA), Premium (1 000 FCFA/30 jours), Établissement (3 500 FCFA/30 jours) et activation à la carte (200 FCFA par fonctionnalité). Configurez `ALPHAPAY_SECRET_KEY`, `ALPHAPAY_WEBHOOK_SECRET` et `SUPABASE_SERVICE_ROLE_KEY` dans `.env.local`, puis exécutez le schéma `supabase/schema.sql`. Le webhook AlphaPay doit pointer vers `/api/payments/webhook`.
+
+
+## Administration et mobile (2.0.4)
+1. Supabase > SQL Editor : exécuter `supabase/admin.sql`, puis décommenter et lancer la requête « Premier administrateur » avec ton e-mail.
+2. La console est sur `/admin` (aperçu chiffré, utilisateurs avec changement d'offre, tickets). Elle passe uniquement par des fonctions SQL qui vérifient `is_admin`.
+3. Validation par e-mail : Supabase > Authentication > Sign In / Providers > Email > désactiver « Confirm email ».
+4. Sous 850 px, une barre d'onglets façon application s'affiche ; la PWA propose son installation (Android/Chrome) ou une aide (iPhone).

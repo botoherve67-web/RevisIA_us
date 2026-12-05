@@ -1,4 +1,5 @@
 import './globals.css';
+import AppNav from '@/components/AppNav';
 
 export const metadata = {
   title: 'RévisIA 2.0 — Apprenez plus intelligemment',
@@ -12,7 +13,8 @@ export const metadata = {
 export const viewport = {
   themeColor: '#101b35',
   width: 'device-width',
-  initialScale: 1
+  initialScale: 1,
+  viewportFit: 'cover'
 };
 
 export default function RootLayout({ children }) {
@@ -20,6 +22,7 @@ export default function RootLayout({ children }) {
     <html lang="fr">
       <body>
         {children}
+        <AppNav />
         <script
           dangerouslySetInnerHTML={{
             __html: "if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));"

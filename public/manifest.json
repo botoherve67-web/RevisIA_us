@@ -20,5 +20,33 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
+  ],
+  "id": "/",
+  "lang": "fr",
+  "orientation": "portrait",
+  "categories": [
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Mes cours",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Mon espace",
+      "url": "/workspace",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

@@ -6,7 +6,7 @@ import { getSupabase } from '@/lib/supabase';
 import { useSession } from '@/lib/useSession';
 
 const NAV = [
-  ['overview','Vue générale','▦'],['tutor','Professeur IA','✦'],['notes','Mes notes','▤'],['tasks','Devoirs & objectifs','✓'],['schedule','Planning','◷'],['groups','Groupes d’étude','◎'],['stats','Performances','↗'],['teacher','Espace enseignant','⌂'],['admin','Administration','⚙']
+  ['overview','Vue générale','▦'],['tutor','Professeur IA','✦'],['notes','Mes notes','▤'],['tasks','Devoirs & objectifs','✓'],['schedule','Planning','◷'],['groups','Groupes d’étude','◎'],['stats','Performances','↗'],['teacher','Espace enseignant','⌂']
 ];
 
 export default function WorkspacePage(){
